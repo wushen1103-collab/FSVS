@@ -1,0 +1,12 @@
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+show_channel_urls: true
+channel_alias: https://mirrors.tuna.tsinghua.edu.cn/anaconda
+custom_channels:
+  conda-forge: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
+  pytorch: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
+  nvidia: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
+  defaults: https://mirrors.tuna.tsinghua.edu.cn/anaconda

@@ -1,0 +1,11 @@
+joblib
+numpy
+pandas
+pytest
+rdkit
+requests
+scikit-learn
+torch
+transformers
+vina
+

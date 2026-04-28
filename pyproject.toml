@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fsvs-hybrid"
+version = "0.1.0"
+description = "Few-shot virtual screening for unseen protein targets under scaffold-heldout evaluation."
+requires-python = ">=3.10"
+dependencies = [
+  "joblib",
+  "numpy",
+  "pandas",
+  "rdkit",
+  "requests",
+  "scikit-learn",
+  "torch",
+  "transformers",
+]
+
+[project.optional-dependencies]
+docking = ["vina"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
