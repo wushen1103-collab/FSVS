@@ -425,7 +425,7 @@ def main() -> None:
 
     output_path = output_dir / f"{cfg.holdout_target}_seed{cfg.seed}_k{cfg.support_k}.json"
     analysis_path = output_dir / payload["analysis_pack_path"]
-    analysis_tmp = analysis_path.with_name(f"{analysis_path.name}.{os.getpid()}.tmp.npz")
+    analysis_staging = analysis_path.with_name(f"{analysis_path.name}.{os.getpid()}.staging.npz")
     analysis_arrays: dict[str, np.ndarray] = {
         "all_smiles": holdout_smiles.astype(str),
         "all_labels": holdout_labels.astype(np.int8),
@@ -451,8 +451,8 @@ def main() -> None:
     if proto_metrics is not None:
         analysis_arrays["proto_only_scores"] = proto_scores[query_mask].astype(np.float32)
         analysis_arrays["support_proto_only_scores"] = proto_scores[support_idx].astype(np.float32)
-    np.savez_compressed(analysis_tmp, **analysis_arrays)
-    os.replace(analysis_tmp, analysis_path)
+    np.savez_compressed(analysis_staging, **analysis_arrays)
+    os.replace(analysis_staging, analysis_path)
     output_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     print(json.dumps(payload["few_shot"], indent=2))
 

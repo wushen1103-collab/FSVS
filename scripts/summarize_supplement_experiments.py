@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 
-REPO = Path("/home/test/wsk/fsvs_unseen_target_20260422")
+REPO = Path("/home/test/wsk/fsvs_unseen_target")
 OUTPUTS = REPO / "outputs"
 RESULTS = REPO / "results"
 TARGET_CSV = Path("/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv")
@@ -198,7 +198,7 @@ def main() -> None:
     write_csv(RESULTS / "2026-04-23_family_breakdown_by_target.csv", family_target_summary)
 
     lines: list[str] = []
-    lines.append("# Reviewer-Safety Supplement Experiments (2026-04-23)")
+    lines.append("# Reviewer-Safety Supplement Experiments")
     lines.append("")
     lines.append("## Completeness")
     for scale in TRAIN_SCALES:

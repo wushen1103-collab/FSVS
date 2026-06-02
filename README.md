@@ -8,7 +8,7 @@ FSVS-Hybrid is a few-shot virtual screening codebase for unseen protein targets 
 - `scripts/`: experiment launchers, queue builders, external benchmark runners, summary scripts, and audit utilities.
 - `configs/`: representative experiment configurations from the completed LIT-PCBA runs.
 - `tests/`: unit tests for metrics, splitters, chemistry utilities, baselines, hybrid fusion, and BindingDB helpers.
-- `paper_submission_tables_20260424/build_submission_tables.py`: lightweight script used to regenerate manuscript tables from locked summaries.
+- `paper_submission_tables/build_submission_tables.py`: lightweight script used to regenerate manuscript tables from locked summaries.
 - `environment/`: cluster-side package mirror configuration retained for reproducibility context.
 
 Large or machine-specific artifacts are intentionally not tracked: conda environments, caches, raw benchmark data, logs, model checkpoints, generated queues, and experiment outputs.

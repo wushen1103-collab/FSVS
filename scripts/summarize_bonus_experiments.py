@@ -16,7 +16,7 @@ from fsvs_lit_pcba.chemistry_analysis import (
 from fsvs_lit_pcba.metrics import compute_classification_metrics
 
 
-REPO = Path("/home/test/wsk/fsvs_unseen_target_20260422")
+REPO = Path("/home/test/wsk/fsvs_unseen_target")
 OUTPUTS = REPO / "outputs"
 RESULTS = REPO / "results"
 SCAFFOLD_DIR = OUTPUTS / "analysispack_k8_w4_uniprot_scaffoldheldout_all15"
@@ -211,7 +211,7 @@ def build_markdown(
     uncertainty_summary: list[dict[str, object]],
     cliff_summary: list[dict[str, object]],
 ) -> str:
-    lines = ["# Bonus Experiment Summary (2026-04-23)", "", "## External BindingDB Transfer"]
+    lines = ["# Bonus Experiment Summary", "", "## External BindingDB Transfer"]
     for row in sorted(bindingdb_summary, key=lambda item: str(item["method"])):
         lines.append(
             f"- {row['method']}: AUROC {row['auroc_mean']:.4f}, AP {row['average_precision_mean']:.4f}, "

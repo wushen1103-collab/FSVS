@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-REPO = Path("/home/test/wsk/fsvs_unseen_target_20260422")
+REPO = Path("/home/test/wsk/fsvs_unseen_target")
 TARGETS = [
     "ADRB2",
     "ALDH1",
@@ -30,7 +30,7 @@ def build_train_scale_queue() -> Path:
     queue: list[dict[str, object]] = []
     for scale in TRAIN_SCALES:
         output_dir = REPO / "outputs" / f"trainscale_k8_hybrid_w4_uniprot_mti{scale}_all15"
-        log_dir = REPO / "logs" / f"trainscale_k8_hybrid_w4_uniprot_mti{scale}_20260423"
+        log_dir = REPO / "logs" / f"trainscale_k8_hybrid_w4_uniprot_mti{scale}"
         for seed in SEEDS:
             for target in TARGETS:
                 queue.append(
@@ -63,7 +63,7 @@ def build_train_scale_queue() -> Path:
                         "log_path": str(log_dir / f"{target}_seed{seed}.log"),
                     }
                 )
-    path = REPO / "scripts" / "queue_trainscale_k8_hybrid_w4_uniprot_20260423.json"
+    path = REPO / "scripts" / "queue_trainscale_k8_hybrid_w4_uniprot.json"
     path.write_text(json.dumps(queue, indent=2), encoding="utf-8")
     return path
 
@@ -74,27 +74,27 @@ def build_efficiency_baseline_commands() -> Path:
     for seed in SEEDS:
         for target in TARGETS:
             for baseline in baselines:
-                log_path = REPO / "logs" / "efficiency_k8_support_baselines_20260423" / f"{target}_seed{seed}_{baseline}.log"
+                log_path = REPO / "logs" / "efficiency_k8_support_baselines" / f"{target}_seed{seed}_{baseline}.log"
                 command = (
                     f"PYTHONPATH={REPO}/src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 "
                     f"{REPO}/.conda_env/bin/python {REPO}/scripts/run_support_baseline.py "
                     f"--target-csv /home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv "
                     f"--data-root /home/test/wsk/TASC-VS/data/lit_pcba/full_data "
-                    f"--cache-dir {REPO}/cache_efficiency_baselines_20260423 "
+                    f"--cache-dir {REPO}/cache_efficiency_baselines "
                     f"--output-dir {REPO}/outputs/efficiency_k8_support_baselines_all15_3seed "
                     f"--holdout-target {target} --support-k 8 --max-eval-inactives 60000 "
                     f"--n-jobs 8 --seed {seed} --baseline-name {baseline} "
                     f"--query-filter none --support-split-mode random > {log_path} 2>&1"
                 )
                 commands.append(command)
-    path = REPO / "scripts" / "commands_efficiency_support_baselines_20260423.txt"
+    path = REPO / "scripts" / "commands_efficiency_support_baselines.txt"
     path.write_text("\n".join(commands) + "\n", encoding="utf-8")
     return path
 
 
 def main() -> None:
     (REPO / "scripts").mkdir(parents=True, exist_ok=True)
-    (REPO / "logs" / "efficiency_k8_support_baselines_20260423").mkdir(parents=True, exist_ok=True)
+    (REPO / "logs" / "efficiency_k8_support_baselines").mkdir(parents=True, exist_ok=True)
     train_queue = build_train_scale_queue()
     baseline_commands = build_efficiency_baseline_commands()
     print(f"train_scale_queue={train_queue}")

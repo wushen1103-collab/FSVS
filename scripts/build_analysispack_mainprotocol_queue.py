@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-REPO = Path("/home/test/wsk/fsvs_unseen_target_20260422")
+REPO = Path("/home/test/wsk/fsvs_unseen_target")
 TARGETS = [
     "ADRB2",
     "ALDH1",
@@ -58,7 +58,7 @@ def add_condition(
     support_split_mode: str,
 ) -> None:
     output_dir = REPO / "outputs" / name
-    log_dir = REPO / "logs" / f"{name}_20260423"
+    log_dir = REPO / "logs" / f"{name}"
     for seed in SEEDS:
         for target in TARGETS:
             cfg = base_config() | {
@@ -104,7 +104,7 @@ def main() -> None:
             query_filter="none",
             support_split_mode="scaffold_heldout",
         )
-    path = REPO / "scripts" / "queue_analysispack_mainprotocol_20260423.json"
+    path = REPO / "scripts" / "queue_analysispack_mainprotocol.json"
     path.write_text(json.dumps(queue, indent=2), encoding="utf-8")
     print(f"queue_path={path}")
     print(f"jobs={len(queue)}")

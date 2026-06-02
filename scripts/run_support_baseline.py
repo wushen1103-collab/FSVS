@@ -168,9 +168,9 @@ def main() -> None:
     }
     output_path = output_dir / f"{args.holdout_target}_seed{args.seed}_k{args.support_k}_{args.baseline_name}.json"
     analysis_path = output_dir / payload["analysis_pack_path"]
-    analysis_tmp = analysis_path.with_name(f"{analysis_path.name}.{os.getpid()}.tmp.npz")
+    analysis_staging = analysis_path.with_name(f"{analysis_path.name}.{os.getpid()}.staging.npz")
     np.savez_compressed(
-        analysis_tmp,
+        analysis_staging,
         query_indices=np.flatnonzero(query_mask).astype(np.int64),
         query_labels=holdout_labels[query_mask].astype(np.int8),
         query_smiles=holdout_smiles[query_mask].astype(str),
@@ -182,7 +182,7 @@ def main() -> None:
         support_smiles=holdout_smiles[support_idx].astype(str),
         support_labels=holdout_labels[support_idx].astype(np.int8),
     )
-    os.replace(analysis_tmp, analysis_path)
+    os.replace(analysis_staging, analysis_path)
     output_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     print(json.dumps(payload["metrics"], indent=2))
 

@@ -119,7 +119,7 @@ def smiles_to_ligand_pdbqt(smiles: str, out_path: Path) -> None:
     if mol is None:
         raise ValueError(f"invalid smiles: {smiles}")
     mol = Chem.AddHs(mol)
-    AllChem.EmbedMolecule(mol, randomSeed=20260423)
+    AllChem.EmbedMolecule(mol, randomSeed=42)
     AllChem.UFFOptimizeMolecule(mol, maxIters=500)
     mol_path = out_path.with_suffix(".mol")
     Chem.MolToMolFile(mol, str(mol_path))

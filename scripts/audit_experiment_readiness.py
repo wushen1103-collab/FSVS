@@ -7,7 +7,7 @@ import statistics as stats
 from pathlib import Path
 
 
-REPO = Path("/home/test/wsk/fsvs_unseen_target_20260422")
+REPO = Path("/home/test/wsk/fsvs_unseen_target")
 OUTPUTS = REPO / "outputs"
 RESULTS = REPO / "results"
 METRICS = ["auroc", "average_precision", "ef1", "hit_rate_1pct"]
@@ -233,7 +233,7 @@ def main() -> None:
     write_csv(RESULTS / "2026-04-23_experiment_inventory_audit.csv", inventory_rows)
 
     lines: list[str] = []
-    lines.append("# Experiment Readiness Audit (2026-04-23)")
+    lines.append("# Experiment Readiness Audit")
     lines.append("")
     lines.append("## Verdict")
     lines.append("The repository is experimentally writable for a computational SCI/Q1-style paper. I do not see another card-neck experiment that must be run before drafting. The remaining gaps are optional positioning choices rather than hard experimental blockers.")

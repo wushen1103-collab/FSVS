@@ -323,11 +323,11 @@ write_file(md / 'README.md', '\n'.join(md_lines) + '\n')
 
 hints = [
     '% Replace placeholder table blocks with:',
-    '% Section 5: \\input{submission_tables_20260424/tex/table1_main_benchmark}',
-    '% Section 5: \\input{submission_tables_20260424/tex/table2_scaffold_significance}',
-    '% Section 5: \\input{submission_tables_20260424/tex/table3_external_benchmarks}',
-    '% Section 6: \\input{submission_tables_20260424/tex/table4_family_breakdown}',
-    '% Section 6: \\input{submission_tables_20260424/tex/table5_efficiency}',
+    '% Section 5: \\input{submission_tables/tex/table1_main_benchmark}',
+    '% Section 5: \\input{submission_tables/tex/table2_scaffold_significance}',
+    '% Section 5: \\input{submission_tables/tex/table3_external_benchmarks}',
+    '% Section 6: \\input{submission_tables/tex/table4_family_breakdown}',
+    '% Section 6: \\input{submission_tables/tex/table5_efficiency}',
 ]
 write_file(md / 'manuscript_input_hints.txt', '\n'.join(hints) + '\n')
 

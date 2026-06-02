@@ -198,7 +198,7 @@ def build_or_load_target_dataset(
             device=ligand_model_device,
         )
         ligand_x = np.concatenate([ligand_x, ligand_embed], axis=1).astype(np.float32, copy=False)
-    tmp_path = cache_path.with_suffix(f".{os.getpid()}.tmp.npz")
+    tmp_path = cache_path.with_suffix(f".{os.getpid()}.staging.npz")
     np.savez_compressed(
         tmp_path,
         fps=fps,
@@ -261,7 +261,7 @@ def build_or_load_target_embeddings(
             embedding = torch.stack(window_embeds, dim=0).mean(dim=0)
             embeddings[target.target_id] = embedding.numpy().astype(np.float32)
 
-    tmp_path = cache_path.with_suffix(f".{os.getpid()}.tmp.npz")
+    tmp_path = cache_path.with_suffix(f".{os.getpid()}.staging.npz")
     np.savez_compressed(tmp_path, **embeddings)
     os.replace(tmp_path, cache_path)
     return embeddings

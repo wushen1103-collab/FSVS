@@ -4,8 +4,8 @@
     "data_root": "/home/test/wsk/TASC-VS/data/lit_pcba/full_data",
     "hf_model_path": "/home/test/wsk/hf_models/esm2_t6_8m_ur50d",
     "ligand_model_path": "/home/test/wsk/hf_models/chemberta_77m_mtr",
-    "cache_dir": "/home/test/wsk/fsvs_unseen_target_20260422/cache",
-    "output_dir": "/home/test/wsk/fsvs_unseen_target_20260422/outputs/chemberta_k8_seed42",
+    "cache_dir": "/home/test/wsk/fsvs_unseen_target/cache",
+    "output_dir": "/home/test/wsk/fsvs_unseen_target/outputs/chemberta_k8_seed42",
     "holdout_target": "ALDH1",
     "support_k": 8,
     "max_train_inactives": 4000,
@@ -20,15 +20,15 @@
     "prototype_weight": 20,
     "calibration_mode": "fixed",
     "rerank_top_frac": 1.0,
-    "log_path": "/home/test/wsk/fsvs_unseen_target_20260422/logs/chemberta_k8_seed42/ALDH1_seed42.log"
+    "log_path": "/home/test/wsk/fsvs_unseen_target/logs/chemberta_k8_seed42/ALDH1_seed42.log"
   },
   {
     "target_csv": "/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv",
     "data_root": "/home/test/wsk/TASC-VS/data/lit_pcba/full_data",
     "hf_model_path": "/home/test/wsk/hf_models/esm2_t6_8m_ur50d",
     "ligand_model_path": "/home/test/wsk/hf_models/chemberta_77m_mtr",
-    "cache_dir": "/home/test/wsk/fsvs_unseen_target_20260422/cache",
-    "output_dir": "/home/test/wsk/fsvs_unseen_target_20260422/outputs/chemberta_k8_seed42",
+    "cache_dir": "/home/test/wsk/fsvs_unseen_target/cache",
+    "output_dir": "/home/test/wsk/fsvs_unseen_target/outputs/chemberta_k8_seed42",
     "holdout_target": "ESR1_ant",
     "support_k": 8,
     "max_train_inactives": 4000,
@@ -43,15 +43,15 @@
     "prototype_weight": 20,
     "calibration_mode": "fixed",
     "rerank_top_frac": 1.0,
-    "log_path": "/home/test/wsk/fsvs_unseen_target_20260422/logs/chemberta_k8_seed42/ESR1_ant_seed42.log"
+    "log_path": "/home/test/wsk/fsvs_unseen_target/logs/chemberta_k8_seed42/ESR1_ant_seed42.log"
   },
   {
     "target_csv": "/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv",
     "data_root": "/home/test/wsk/TASC-VS/data/lit_pcba/full_data",
     "hf_model_path": "/home/test/wsk/hf_models/esm2_t6_8m_ur50d",
     "ligand_model_path": "/home/test/wsk/hf_models/chemberta_77m_mtr",
-    "cache_dir": "/home/test/wsk/fsvs_unseen_target_20260422/cache",
-    "output_dir": "/home/test/wsk/fsvs_unseen_target_20260422/outputs/chemberta_k8_seed42",
+    "cache_dir": "/home/test/wsk/fsvs_unseen_target/cache",
+    "output_dir": "/home/test/wsk/fsvs_unseen_target/outputs/chemberta_k8_seed42",
     "holdout_target": "GBA",
     "support_k": 8,
     "max_train_inactives": 4000,
@@ -66,15 +66,15 @@
     "prototype_weight": 20,
     "calibration_mode": "fixed",
     "rerank_top_frac": 1.0,
-    "log_path": "/home/test/wsk/fsvs_unseen_target_20260422/logs/chemberta_k8_seed42/GBA_seed42.log"
+    "log_path": "/home/test/wsk/fsvs_unseen_target/logs/chemberta_k8_seed42/GBA_seed42.log"
   },
   {
     "target_csv": "/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv",
     "data_root": "/home/test/wsk/TASC-VS/data/lit_pcba/full_data",
     "hf_model_path": "/home/test/wsk/hf_models/esm2_t6_8m_ur50d",
     "ligand_model_path": "/home/test/wsk/hf_models/chemberta_77m_mtr",
-    "cache_dir": "/home/test/wsk/fsvs_unseen_target_20260422/cache",
-    "output_dir": "/home/test/wsk/fsvs_unseen_target_20260422/outputs/chemberta_k8_seed42",
+    "cache_dir": "/home/test/wsk/fsvs_unseen_target/cache",
+    "output_dir": "/home/test/wsk/fsvs_unseen_target/outputs/chemberta_k8_seed42",
     "holdout_target": "KAT2A",
     "support_k": 8,
     "max_train_inactives": 4000,
@@ -89,15 +89,15 @@
     "prototype_weight": 20,
     "calibration_mode": "fixed",
     "rerank_top_frac": 1.0,
-    "log_path": "/home/test/wsk/fsvs_unseen_target_20260422/logs/chemberta_k8_seed42/KAT2A_seed42.log"
+    "log_path": "/home/test/wsk/fsvs_unseen_target/logs/chemberta_k8_seed42/KAT2A_seed42.log"
   },
   {
     "target_csv": "/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv",
     "data_root": "/home/test/wsk/TASC-VS/data/lit_pcba/full_data",
     "hf_model_path": "/home/test/wsk/hf_models/esm2_t6_8m_ur50d",
     "ligand_model_path": "/home/test/wsk/hf_models/chemberta_77m_mtr",
-    "cache_dir": "/home/test/wsk/fsvs_unseen_target_20260422/cache",
-    "output_dir": "/home/test/wsk/fsvs_unseen_target_20260422/outputs/chemberta_k8_seed42",
+    "cache_dir": "/home/test/wsk/fsvs_unseen_target/cache",
+    "output_dir": "/home/test/wsk/fsvs_unseen_target/outputs/chemberta_k8_seed42",
     "holdout_target": "MAPK1",
     "support_k": 8,
     "max_train_inactives": 4000,
@@ -112,15 +112,15 @@
     "prototype_weight": 20,
     "calibration_mode": "fixed",
     "rerank_top_frac": 1.0,
-    "log_path": "/home/test/wsk/fsvs_unseen_target_20260422/logs/chemberta_k8_seed42/MAPK1_seed42.log"
+    "log_path": "/home/test/wsk/fsvs_unseen_target/logs/chemberta_k8_seed42/MAPK1_seed42.log"
   },
   {
     "target_csv": "/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv",
     "data_root": "/home/test/wsk/TASC-VS/data/lit_pcba/full_data",
     "hf_model_path": "/home/test/wsk/hf_models/esm2_t6_8m_ur50d",
     "ligand_model_path": "/home/test/wsk/hf_models/chemberta_77m_mtr",
-    "cache_dir": "/home/test/wsk/fsvs_unseen_target_20260422/cache",
-    "output_dir": "/home/test/wsk/fsvs_unseen_target_20260422/outputs/chemberta_k8_seed42",
+    "cache_dir": "/home/test/wsk/fsvs_unseen_target/cache",
+    "output_dir": "/home/test/wsk/fsvs_unseen_target/outputs/chemberta_k8_seed42",
     "holdout_target": "TP53",
     "support_k": 8,
     "max_train_inactives": 4000,
@@ -135,15 +135,15 @@
     "prototype_weight": 20,
     "calibration_mode": "fixed",
     "rerank_top_frac": 1.0,
-    "log_path": "/home/test/wsk/fsvs_unseen_target_20260422/logs/chemberta_k8_seed42/TP53_seed42.log"
+    "log_path": "/home/test/wsk/fsvs_unseen_target/logs/chemberta_k8_seed42/TP53_seed42.log"
   },
   {
     "target_csv": "/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv",
     "data_root": "/home/test/wsk/TASC-VS/data/lit_pcba/full_data",
     "hf_model_path": "/home/test/wsk/hf_models/esm2_t6_8m_ur50d",
     "ligand_model_path": "/home/test/wsk/hf_models/chemberta_77m_mtr",
-    "cache_dir": "/home/test/wsk/fsvs_unseen_target_20260422/cache",
-    "output_dir": "/home/test/wsk/fsvs_unseen_target_20260422/outputs/chemberta_k8_seed42",
+    "cache_dir": "/home/test/wsk/fsvs_unseen_target/cache",
+    "output_dir": "/home/test/wsk/fsvs_unseen_target/outputs/chemberta_k8_seed42",
     "holdout_target": "VDR",
     "support_k": 8,
     "max_train_inactives": 4000,
@@ -158,6 +158,6 @@
     "prototype_weight": 20,
     "calibration_mode": "fixed",
     "rerank_top_frac": 1.0,
-    "log_path": "/home/test/wsk/fsvs_unseen_target_20260422/logs/chemberta_k8_seed42/VDR_seed42.log"
+    "log_path": "/home/test/wsk/fsvs_unseen_target/logs/chemberta_k8_seed42/VDR_seed42.log"
   }
 ]

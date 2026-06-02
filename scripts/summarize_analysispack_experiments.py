@@ -14,7 +14,7 @@ from fsvs_lit_pcba.posthoc import brier_score, expected_calibration_error, sigmo
 from fsvs_lit_pcba.baselines import support_knn_scores
 
 
-REPO = Path("/home/test/wsk/fsvs_unseen_target_20260422")
+REPO = Path("/home/test/wsk/fsvs_unseen_target")
 OUTPUTS = REPO / "outputs"
 RESULTS = REPO / "results"
 TARGET_CSV = Path("/home/test/wsk/TASC-VS/data/eval_targets/lit_pcba_targets.csv")
@@ -505,7 +505,7 @@ def main() -> None:
     write_csv(RESULTS / "2026-04-23_analysispack_case_study_hits.csv", case_hit_rows)
 
     summary_lines = [
-        "# Analysis Pack Experiment Summary (2026-04-23)",
+        "# Analysis Pack Experiment Summary",
         "",
         "## Coverage",
         f"- Main split analysis directories complete: {all(completeness[name] for name in MAIN_DIRS.values())}",

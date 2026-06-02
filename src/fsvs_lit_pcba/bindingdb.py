@@ -99,7 +99,7 @@ def build_or_load_bindingdb_target_dataset(
         )
         ligand_x = np.concatenate([ligand_x, ligand_embed], axis=1).astype(np.float32, copy=False)
 
-    tmp_path = cache_path.with_suffix(f".{os.getpid()}.tmp.npz")
+    tmp_path = cache_path.with_suffix(f".{os.getpid()}.staging.npz")
     np.savez_compressed(
         tmp_path,
         target_id=np.asarray([str(target_id)]),
